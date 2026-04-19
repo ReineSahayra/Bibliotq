@@ -13,7 +13,15 @@ public class Main {
         Livre l8 = new Livre("L08", "Mon royaume", "Mark Lutz");
         Livre l9 = new Livre("L09", "MM", "Mark Lutz");
         Livre l10 = new Livre("L10", "Vieux père", "Mark Lutz");
-        l1.toString();
-        l2.toString();
-    }
+        System.out.println(l1);
+        System.out.println(l2);
+        System.out.println(l3);
+        System.out.println(l4);
+        System.out.println(l5);
+        System.out.println(l6);
+        System.out.println(l7);
+        System.out.println(l8);
+        System.out.println(l9);
+        System.out.println(l10);
+}
 }
